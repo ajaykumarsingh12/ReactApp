@@ -1,0 +1,29 @@
+@import "../../app.scss";
+.parallax {
+  height: 100%;
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+
+  h1 {
+    font-size: 100px;
+    z-index: 999;
+    @include mobile {
+      font-size: 50px;
+      text-align: center;
+    }
+  }
+  .mountains {
+    background-image: url("/Images/benjamin-voros-phIFdC6lA4E-unsplash.jpg");
+    height: 100%;
+    width: 100%;
+    background-size: cover;
+    background-position: bottom;
+    position: absolute;
+    z-index: 3;
+ 
+  }
+}
